@@ -11,11 +11,16 @@ marked **[py]** or **[ts]**.
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-29
+
 ### Fixed
 - **[ts]** `npm publish` no longer auto-corrects `package.json`: the bin path
   is written as npm normalizes it, and the release job builds before
   publishing. npm's "script name ... was invalid and removed" warning in
   earlier publish logs was a path normalization; the bin was always kept.
+- Documentation: the READMEs referred to the paper behind the debate pipeline
+  only by its arXiv number. They now cite it by title and authors (Anwar
+  Alajmi and Gabriele Pergola).
 
 ## [0.3.0] - 2026-09-24
 
@@ -342,7 +347,8 @@ before this CHANGELOG was started, ordered from oldest to newest:
   TS examples against the built package surface.
 - Lock files committed for reproducibility.
 
-[Unreleased]: https://github.com/mokhld/llm-jury/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/mokhld/llm-jury/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/mokhld/llm-jury/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/mokhld/llm-jury/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/mokhld/llm-jury/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/mokhld/llm-jury/releases/tag/v0.1.1

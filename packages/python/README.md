@@ -26,7 +26,7 @@ It wraps a classifier returning `(label, confidence)` and adds confidence-based 
 
 ### Research Inspiration
 
-`llm-jury` is inspired by the CEJ (Collaborative Expert Judgment) module described in [arXiv:2512.23732](https://arxiv.org/abs/2512.23732). This package generalizes that pattern into a domain-agnostic SDK with pluggable classifiers, multiple debate modes, multiple judge strategies, threshold calibration, and Python + TypeScript distributions.
+`llm-jury` is inspired by the CEJ (Collaborative Expert Judgment) module described in "When in Doubt, Consult: Expert Debate for Sexism Detection via Confidence-Based Routing" by Anwar Alajmi and Gabriele Pergola ([arXiv:2512.23732](https://arxiv.org/abs/2512.23732)). This package generalizes that pattern into a domain-agnostic SDK with pluggable classifiers, multiple debate modes, multiple judge strategies, threshold calibration, and Python + TypeScript distributions.
 
 ## Install
 
